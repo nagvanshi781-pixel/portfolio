@@ -8,10 +8,8 @@ export function ScrollProgress() {
 
   return (
     <motion.div
-      style={{ scaleX, transformOrigin: "left" }}
+      style={{ scaleX, transformOrigin: "left", background: "linear-gradient(90deg, #00d2ff, #00ff9d, #f0c040)" }}
       className="fixed top-0 left-0 right-0 h-[2px] z-[200] origin-left"
-      css-var="background: linear-gradient(90deg, #00d2ff, #00ff9d, #f0c040)"
-      style2={{ background: "linear-gradient(90deg, #00d2ff, #00ff9d, #f0c040)", scaleX }}
     />
   );
 }
