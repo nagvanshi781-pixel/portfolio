@@ -15,7 +15,7 @@ function Counter({ num, suffix }: { num: number; suffix: string }) {
     <motion.span
       className="font-display text-5xl text-[#00d2ff] leading-none"
       initial={{ opacity: 0 }}
-      whileInView={() => {}}
+      animate={{ opacity: 1}}
     >
       <motion.span
         initial={{ opacity: 0 }}
